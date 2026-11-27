@@ -140,6 +140,10 @@ function pruneDict(dict) {
 
 function categoriseData(data) {
   data.forEach(item => {
+    // Some items in the dataset have no image; they can't be shown in the graph
+    if (!item.asset) {
+      return
+    }
     categoriseItem(item)
   })
   pruneDict(itemsByCreators)

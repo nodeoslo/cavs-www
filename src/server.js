@@ -22,8 +22,13 @@ const app = express()
 // Tell any CSS tooling (such as Material UI) to use all vendor prefixes if the
 // user agent is not known.
 // -----------------------------------------------------------------------------
-global.navigator = global.navigator || {}
-global.navigator.userAgent = global.navigator.userAgent || 'all'
+// Node >= 21 ships a read-only `navigator` global, so plain assignment throws;
+// define it explicitly to keep the same behaviour on old and new Node versions.
+Object.defineProperty(global, 'navigator', {
+  value: {userAgent: 'all'},
+  writable: true,
+  configurable: true,
+})
 
 //
 // Register Node.js middleware
