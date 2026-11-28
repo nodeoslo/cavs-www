@@ -18,6 +18,11 @@ NODE_ENV=production npm run build
 node build/server.js
 ```
 
+For development, `npm start` builds, starts the
+server and rebuilds on changes. The app runs on port 3000 and Browsersync
+(live reload) on port 3001. It cleans the `build` folder first, so run the
+production build again before `node build/server.js`.
+
 - The app is served under the `/cavs` base path: http://localhost:3000/cavs/
 - Use port 3000 or 3001. The Sanity project only allows these localhost
   origins (CORS), so client-side requests fail on other ports.
