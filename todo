@@ -1,27 +1,27 @@
 
-Items med flere sider har lavoppløste bilder for sidene etter den første.
+Items with several pages have low-resolution images for the pages after the first.
 
-Personsider
-X Mangler fortsatt hvilke perioder folk var ved CAVS på person-sider
-X Vanskelig å forstå 'related work' – virker som om det er arbeidet som bare er 'relatert', mens det faktisk er arbeid
+Person pages
+X Still missing which periods people were at CAVS on person pages
+X Hard to understand 'related work' – it reads as if the work is merely 'related', when it actually is their work
 
-- Vi må ha med når de døde, om de er døde
+- We need to include when they died, if they are dead
 - data is missing
 - load indicator (M in MIT logo)
 
-Lista over formater /format/proposals:
-– Veldig lavoppløse bilder f.eks http://localhost:3001/format/proposals
+The list of formats /format/proposals:
+– Very low-resolution images, e.g. http://localhost:3001/format/proposals
 
-Dokumentasjonssider:
-X Vanskelig å forstå at man er inne på et verk. Kunne vi hatt "PART OF:" over tittelen? Det er nesten viktigere.
-X Kunne vi hatt navnene på de som lagde verket på dokumentasjonssidene?
+Documentation pages:
+X Hard to understand that you are inside a work. Could we have "PART OF:" above the title? That is almost more important.
+X Could we have the names of those who made the work on the documentation pages?
 
 Subjects:
-– Det ser ikke ut som vi ikke viser groups på denne siden, bare items? Burde vært motsatt?
+– It looks like we don't show groups on this page, only items? Should have been the other way around?
 
-Annet:
-X Total faceplant her: http://localhost:3001/group/Zy2wQAJhvq9Xno04o1AOTC
-X Her er det også nåt på tok: http://localhost:3001/group/HJnSDM2wKppNLBdPGhvgs2
+Other:
+X Total faceplant here: http://localhost:3001/group/Zy2wQAJhvq9Xno04o1AOTC
+X Something is off here too: http://localhost:3001/group/HJnSDM2wKppNLBdPGhvgs2
 
 
-- Lage footer
+- Make footer

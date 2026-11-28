@@ -121,7 +121,12 @@ pe.skipNodeFiles()
 pe.skipPackage('express')
 
 app.use((err, req, res, next) => { // eslint-disable-line no-unused-vars
-  console.error(pe.render(err))
+  if (err.status === 404) {
+    // Ordinary missing page (e.g. requests outside /cavs); no stack trace needed
+    console.info(`404 ${req.method} ${req.originalUrl}`) // eslint-disable-line no-console
+  } else {
+    console.error(pe.render(err))
+  }
   const html = ReactDOM.renderToStaticMarkup(
     <Html
       title="Internal Server Error"
