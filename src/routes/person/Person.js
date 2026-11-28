@@ -54,7 +54,7 @@ class Persons extends React.Component {
             {this.renderDates(deceased, dob)}
           </div>
           {
-            portraits && portraits[0]
+            portraits && portraits[0] && portraits[0].asset
             && (
               <img
                 className={s.mainImage}

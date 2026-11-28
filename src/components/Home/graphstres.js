@@ -140,8 +140,8 @@ function pruneDict(dict) {
 
 function categoriseData(data) {
   data.forEach(item => {
-    // Some items in the dataset have no image; they can't be shown in the graph
-    if (!item.asset) {
+    // Items without an image, or whose image file is missing, can't be shown
+    if (!item.asset || !item.asset.url) {
       return
     }
     categoriseItem(item)

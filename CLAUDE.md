@@ -21,3 +21,18 @@ node build/server.js
 - The app is served under the `/cavs` base path: http://localhost:3000/cavs/
 - Use port 3000 or 3001. The Sanity project only allows these localhost
   origins (CORS), so client-side requests fail on other ports.
+
+## Missing images
+
+Image files uploaded to Sanity before July 2017 no longer exist on
+`cdn.sanity.io`, although their asset documents still do.
+
+- A missing image is treated exactly like an image that was never there.
+  `src/createFetch.js` removes such image entries from every query result, so
+  components never see them and `images[0]` can always be shown.
+- Lists that show a cross for documents without images (works, search) show
+  the same cross when all images are missing. Nothing else shows a cross, and
+  the home page must never show missing images.
+- `npm run missing-images` checks every asset against the CDN and writes
+  `MISSING_IMAGES.md` and `missing-images.json` (both ignored by git) with the
+  affected documents.
