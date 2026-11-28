@@ -9,3 +9,10 @@ npm-debug.log
 yarn-error.log
 coverage
 .nyc_output
+
+# Report generated from the dataset; kept locally only
+MISSING_IMAGES.md
+
+# Lockfiles are not used by the build (the Dockerfile installs from package.json)
+package-lock.json
+yarn.lock
