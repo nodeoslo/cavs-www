@@ -144,6 +144,11 @@ app.use((err, req, res, next) => { // eslint-disable-line no-unused-vars
 // Launch the server
 // -----------------------------------------------------------------------------
 
-app.listen(config.port, () => {
-  console.info(`The server is running at http://localhost:${config.port}/`) // eslint-disable-line
-})
+// Netlify functions import the app instead of listening on a port
+if (!process.env.AWS_LAMBDA_FUNCTION_NAME) {
+  app.listen(config.port, () => {
+    console.info(`The server is running at http://localhost:${config.port}/`) // eslint-disable-line
+  })
+}
+
+export default app
