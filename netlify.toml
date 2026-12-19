@@ -1,0 +1,19 @@
+[build]
+  command = "NODE_ENV=production npm run build && rm -rf dist && mkdir -p dist && cp -R build/public dist/cavs"
+  publish = "dist"
+  functions = "netlify/functions"
+  edge_functions = "netlify/edge-functions"
+
+[functions]
+  node_bundler = "esbuild"
+
+[[redirects]]
+  from = "/"
+  to = "/cavs/"
+  status = 302
+
+# Static files in dist/ win; everything else is rendered by the Express app
+[[redirects]]
+  from = "/*"
+  to = "/.netlify/functions/server"
+  status = 200

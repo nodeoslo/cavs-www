@@ -17,3 +17,6 @@ missing-images.json
 # Lockfiles are not used by the build (the Dockerfile installs from package.json)
 package-lock.json
 yarn.lock
+
+dist
+.netlify
